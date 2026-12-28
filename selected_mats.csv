@@ -1,0 +1,6 @@
+stage,module,zone,leg,slew_deg,peak_load_t,lowest_load_t,force_kn,mat_side_m,mat_thick_m,effective_side_m,pressure_kpa,water_factor,allowable_kpa,utilisation_pct,setback_m,setback_needed_m,status
+1,PR-M01,Z1,FL,45,71.63,48.57,702.64,3.0,0.2,3.0,79.87,1.0,220.0,36.31,4.15,1.5,PASS
+2,PR-M02,Z1,FL,45,84.87,38.63,832.61,3.0,0.2,2.81,107.19,1.0,220.0,48.72,3.15,1.5,PASS
+3,PR-M03,Z2,FL,45,107.41,20.49,1053.68,3.0,0.25,3.0,119.33,0.8,144.0,82.86,3.15,2.25,PASS
+5,PR-M05,Z3,FL,45,115.98,13.02,1137.77,3.5,0.3,3.5,95.58,0.71,107.14,89.21,2.9,2.4,PASS
+6,PR-M06,Z3,FL,45,68.57,50.53,672.69,3.0,0.2,3.0,76.54,0.75,112.5,68.04,2.65,2.4,PASS

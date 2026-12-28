@@ -1,0 +1,16 @@
+name,value
+carrier_t,75
+carrier_x_m,0
+upper_t,30
+upper_x_m,-1.0
+counterweight_t,80
+counterweight_x_m,-5.5
+boom_t,18
+boom_radius_fraction,0.35
+outrigger_half_length_m,4.35
+outrigger_half_width_m,4.35
+float_width_m,0.8
+dynamic_factor,1.10
+timber_bending_kpa,8000
+timber_shear_kpa,800
+timber_unit_weight_kn_m3,9

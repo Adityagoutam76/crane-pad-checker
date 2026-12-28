@@ -1,0 +1,4 @@
+zone,from_m,to_m,q_allow_dry_kpa,water_depth_m,trench_depth_m,setback_ratio
+Z1,0,40,220,3.5,1.5,1.0
+Z2,40,85,180,1.8,1.5,1.5
+Z3,85,120,150,1.5,1.2,2.0
